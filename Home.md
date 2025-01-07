@@ -1,5 +1,2 @@
-Welcome to the pymoca wiki!
 
-Modelica by example: 
-
-http://book.xogeny.com/
+The only current documentation is what's contained in the [GitHub repository](https://github.com/pymoca/pymoca).
